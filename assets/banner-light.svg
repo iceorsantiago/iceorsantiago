@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Santiago Aispur, aspiring DevOps engineer and software developer">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f8fa"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#d0d7de"/></pattern></defs>
+  <rect width="1280" height="300" rx="18" fill="url(#g)"/>
+  <rect width="1280" height="300" rx="18" fill="url(#dots)" opacity=".55"/>
+  <rect x="0.5" y="0.5" width="1279" height="299" rx="18" fill="none" stroke="#d0d7de"/>
+  <text x="64" y="92" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" fill="#2ea043">$ whoami</text>
+  <text x="62" y="150" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#1f2328">Santiago Aispur</text>
+  <text x="64" y="192" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328">Aspiring DevOps Engineer · Software Developer</text>
+  <text x="64" y="232" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#59636e">Linux · Docker · GitHub Actions · Python · TypeScript</text>
+  <text x="64" y="262" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#59636e">CS student · Yachay Tech University · Ecuador <tspan fill="#0969da">· open to junior / intern roles</tspan></text>
+  <line x1="760" y1="150" x2="1200" y2="150" stroke="#d0d7de" stroke-width="3"/>
+  <line x1="760" y1="150" x2="1200" y2="150" stroke="#2ea043" stroke-width="3" stroke-dasharray="440" stroke-dashoffset="440">
+    <animate attributeName="stroke-dashoffset" values="440;0;0" keyTimes="0;0.7;1" dur="4s" repeatCount="indefinite"/></line><g><circle cx="760" cy="150" r="20" fill="#ffffff" stroke="#d0d7de" stroke-width="3"/>
+    <circle cx="760" cy="150" r="20" fill="#2ea043" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.000;0.040;0.95;1" dur="4s" repeatCount="indefinite"/></circle>
+    <path d="M752 150 l6 6 l11 -12" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.000;0.040;0.95;1" dur="4s" repeatCount="indefinite"/></path>
+    <text x="760" y="198" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#59636e">commit</text></g><g><circle cx="870" cy="150" r="20" fill="#ffffff" stroke="#d0d7de" stroke-width="3"/>
+    <circle cx="870" cy="150" r="20" fill="#2ea043" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.175;0.215;0.95;1" dur="4s" repeatCount="indefinite"/></circle>
+    <path d="M862 150 l6 6 l11 -12" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.175;0.215;0.95;1" dur="4s" repeatCount="indefinite"/></path>
+    <text x="870" y="198" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#59636e">lint</text></g><g><circle cx="980" cy="150" r="20" fill="#ffffff" stroke="#d0d7de" stroke-width="3"/>
+    <circle cx="980" cy="150" r="20" fill="#2ea043" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.350;0.390;0.95;1" dur="4s" repeatCount="indefinite"/></circle>
+    <path d="M972 150 l6 6 l11 -12" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.350;0.390;0.95;1" dur="4s" repeatCount="indefinite"/></path>
+    <text x="980" y="198" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#59636e">test</text></g><g><circle cx="1090" cy="150" r="20" fill="#ffffff" stroke="#d0d7de" stroke-width="3"/>
+    <circle cx="1090" cy="150" r="20" fill="#2ea043" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.525;0.565;0.95;1" dur="4s" repeatCount="indefinite"/></circle>
+    <path d="M1082 150 l6 6 l11 -12" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.525;0.565;0.95;1" dur="4s" repeatCount="indefinite"/></path>
+    <text x="1090" y="198" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#59636e">scan</text></g><g><circle cx="1200" cy="150" r="20" fill="#ffffff" stroke="#d0d7de" stroke-width="3"/>
+    <circle cx="1200" cy="150" r="20" fill="#2ea043" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.700;0.740;0.95;1" dur="4s" repeatCount="indefinite"/></circle>
+    <path d="M1192 150 l6 6 l11 -12" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.700;0.740;0.95;1" dur="4s" repeatCount="indefinite"/></path>
+    <text x="1200" y="198" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#59636e">build</text></g>
+  <text x="980" y="88" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#59636e">CI on every push: tests · secret scan · build</text>
+</svg>
