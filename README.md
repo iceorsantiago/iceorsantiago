@@ -79,6 +79,24 @@ Food traceability and automatic donor reports for the Imbabura Food Bank. Team R
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/iceorsantiago/studyflow"><img src="assets/studyflow.png" alt="StudyFlow screenshot" width="100%"></a>
+
+### [StudyFlow](https://github.com/iceorsantiago/studyflow)
+Local-first study and time tracker for Linux, with local AI through Ollama.
+
+- Privacy enforced in the main process: cloud AI refused until consent; keys sealed by the system keyring
+- Encrypted data file option, daily snapshots, recovery screen
+- CI on every push: tests, lint, `npm audit`, gitleaks, Windows/Linux build matrix; release workflow with SHA256 sums + SBOM
+- **463 unit tests** · `.deb` packaging · `doctor.sh` health check
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
 ### 🏆 Leadership & results
 
 - 🥇 **1st place at Yachay Tech**, IEEEXtreme Programming Competition 2026
@@ -86,6 +104,8 @@ Food traceability and automatic donor reports for the Imbabura Food Bank. Team R
 - **President**, Computer Science Club, Yachay Tech
 - **Coordinator & Scrum Master**, CompuFest 2026 and its Hackathon Edition
 - IEEE and IEEE Computational Intelligence Society student member
+</td>
+<td width="50%" valign="top">
 
 ### 🎓 Coursework
 
@@ -94,6 +114,8 @@ Food traceability and automatic donor reports for the Imbabura Food Bank. Team R
 | [distributed-physics-simulator](https://github.com/iceorsantiago/distributed-physics-simulator)<br><sub>C++17 · OpenMP vs fork+mmap · TCP · Raspberry Pi</sub> | Operating Systems |
 | [computer-networks-coursework](https://github.com/iceorsantiago/computer-networks-coursework)<br><sub>LLM fix verifier over a networked API · sockets · Docker</sub> | Computer Networks |
 | [reinforcement-learning-coursework](https://github.com/iceorsantiago/reinforcement-learning-coursework)<br><sub>Tabular RL vs DQN · 10 seeds · LangGraph agent</sub> | Intelligent Agents |
+
+<sub>**Also completed:** Operating Systems · Computer Networks · Computer Architecture · Databases · Web Development · Advanced Programming (C/C++) · Neural Networks · Computational Logic · Numerical Methods · Multilinear Algebra</sub>
 
 </td>
 </tr>
