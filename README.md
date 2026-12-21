@@ -17,7 +17,7 @@ I'm a 7th-semester Computer Science student at Yachay Tech University. Linux (De
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/iceorsantiago/ouh-llama"><img src="assets/ouh-llama.png" alt="Ouh Llama screenshot"></a>
+<a href="https://github.com/iceorsantiago/ouh-llama"><img src="assets/ouh-llama.png" alt="Ouh Llama screenshot" width="100%"></a>
 
 ### [Ouh Llama](https://github.com/iceorsantiago/ouh-llama)
 Private desktop chat for local Ollama models. Nothing leaves the machine.
@@ -30,7 +30,7 @@ Private desktop chat for local Ollama models. Nothing leaves the machine.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/iceorsantiago/uv-traffic-light"><img src="assets/uv-willak-phone.png" alt="UV Willak screenshot"></a>
+<a href="https://github.com/iceorsantiago/uv-traffic-light"><img src="assets/uv-willak-phone.png" alt="UV Willak screenshot" width="100%"></a>
 
 ### [UV Willak](https://github.com/iceorsantiago/uv-traffic-light)
 UV-index traffic light for Urcuquí, Ecuador. YOSW 2026 Ideathon, team lead.
@@ -45,7 +45,7 @@ UV-index traffic light for Urcuquí, Ecuador. YOSW 2026 Ideathon, team lead.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/iceorsantiago/food-bank-imbabura"><img src="assets/food-bank.png" alt="Kernel Nutritivo screenshot"></a>
+<a href="https://github.com/iceorsantiago/food-bank-imbabura"><img src="assets/food-bank.png" alt="Kernel Nutritivo screenshot" width="100%"></a>
 
 ### [Kernel Nutritivo](https://github.com/iceorsantiago/food-bank-imbabura) · 🥈 2nd place
 Food traceability and automatic donor reports for the Imbabura Food Bank. Team Red Bytes, 2026.
