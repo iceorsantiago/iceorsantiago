@@ -9,7 +9,7 @@
   <img alt="Remote or Quito, Ecuador" src="https://img.shields.io/badge/Remote%20%C2%B7%20Quito-Ecuador-555?style=for-the-badge">
 </p>
 
-I'm a 7th-semester Computer Science student at Yachay Tech University. Linux (Debian 13) is my daily driver, and I care about what happens after "it works on my machine": **repeatable builds, containers, CI pipelines, tests that catch regressions, and docs that say what was and wasn't verified.** Every repo below runs its tests and a secret scan in GitHub Actions on each push.
+I'm a 7th-semester Computer Science student at Yachay Tech University. Linux (Debian 13) is my daily driver, and I care about what happens after "it works on my machine": **repeatable builds, containers, CI pipelines, tests that catch regressions, and docs that say what was and wasn't verified.** Every public repo below runs its tests and a secret scan in GitHub Actions on each push.
 
 ## 🌐 Running in production
 
