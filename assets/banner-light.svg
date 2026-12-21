@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Santiago Aispur, aspiring DevOps engineer and software developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Santiago Aispur, full stack developer">
   <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f8fa"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
   <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#d0d7de"/></pattern></defs>
   <rect width="1280" height="300" rx="18" fill="url(#g)"/>
@@ -6,8 +6,8 @@
   <rect x="0.5" y="0.5" width="1279" height="299" rx="18" fill="none" stroke="#d0d7de"/>
   <text x="64" y="92" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="18" fill="#2ea043">$ whoami</text>
   <text x="62" y="150" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#1f2328">Santiago Aispur</text>
-  <text x="64" y="192" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328">Aspiring DevOps Engineer · Software Developer</text>
-  <text x="64" y="232" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#59636e">Linux · Docker · GitHub Actions · Python · TypeScript</text>
+  <text x="64" y="192" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" fill="#1f2328">Full Stack Developer · Web · Mobile · APIs</text>
+  <text x="64" y="232" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="16" fill="#59636e">React · Next.js · React Native · Python · PostgreSQL · Docker</text>
   <text x="64" y="262" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#59636e">CS student · Yachay Tech University · Ecuador <tspan fill="#0969da">· open to junior / intern roles</tspan></text>
   <line x1="760" y1="150" x2="1200" y2="150" stroke="#d0d7de" stroke-width="3"/>
   <line x1="760" y1="150" x2="1200" y2="150" stroke="#2ea043" stroke-width="3" stroke-dasharray="440" stroke-dashoffset="440">

@@ -1,15 +1,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Santiago Aispur: aspiring DevOps engineer and software developer" src="assets/banner-light.svg" width="100%">
+  <img alt="Santiago Aispur: full stack developer" src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/santiago-aispur-300572207/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Santiago%20Aispur-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <img alt="Open to junior and intern roles" src="https://img.shields.io/badge/Open%20to-Junior%20DevOps%20%C2%B7%20Intern-2ea043?style=for-the-badge">
+  <img alt="Open to junior and intern roles" src="https://img.shields.io/badge/Open%20to-Junior%20Full%20Stack%20%C2%B7%20Intern-2ea043?style=for-the-badge">
   <img alt="Remote or Quito, Ecuador" src="https://img.shields.io/badge/Remote%20%C2%B7%20Quito-Ecuador-555?style=for-the-badge">
 </p>
 
-I'm a 7th-semester Computer Science student at Yachay Tech University. Linux (Debian 13) is my daily driver, and I care about what happens after "it works on my machine": **repeatable builds, containers, CI pipelines, tests that catch regressions, and docs that say what was and wasn't verified.** Every public repo below runs its tests and a secret scan in GitHub Actions on each push.
+I'm a 7th-semester Computer Science student at Yachay Tech University and a **full stack developer**: I build the frontend, the API and the database behind it, and the mobile app when there is one, from **React / Next.js and React Native to Python (Flask, FastAPI) and PostgreSQL**. I also take apps past "it works on my machine": **Docker, CI pipelines and tests that catch regressions.** Every public repo below runs its tests and a secret scan in GitHub Actions on each push.
 
 ## 🌐 Running in production
 
@@ -23,9 +23,10 @@ I'm a 7th-semester Computer Science student at Yachay Tech University. Linux (De
 ### [CompuFest 2026 · Hackathon Edition](https://hackthefest.yachaytech.edu.ec) ↗
 Registration, payments and on-site operations for Yachay Tech's hackathon (9–11 Dec 2026). I was **Scrum Master** and the top committer (156 of 275 commits on the web platform, 83 of 121 on the mobile app).
 
-- **Live at** [hackthefest.yachaytech.edu.ec](https://hackthefest.yachaytech.edu.ec): Docker Compose stack (PostgreSQL · Flask API · Next.js) behind **Nginx with TLS, rate limiting and security headers**
-- **Ops:** `pg_dump` backup script for cron (retention, off-site copy), health endpoint, post-deploy smoke test, GitHub Actions CI
-- **Real load:** 65 participants · 31 teams · 11 institutions; the Expo staff app did **QR check-in for every participant** and 248 meal redemptions
+- **Web:** Next.js + React frontend (registration, teams, payments, admin and staff panels) with end-to-end tests
+- **API:** Flask routes, models and migrations on PostgreSQL, transactional email, backend test suite
+- **Mobile:** Expo / React Native staff app: **QR check-in for every participant** and 248 meal redemptions
+- **Live at** [hackthefest.yachaytech.edu.ec](https://hackthefest.yachaytech.edu.ec) for 65 participants · 31 teams · 11 institutions; Docker Compose behind Nginx with TLS, GitHub Actions CI
 
 <sub>Source is private (university event). Team: Ariel Pincay (backend and container setup), William Garzon and others.</sub>
 
@@ -124,15 +125,17 @@ Local-first study and time tracker for Linux, with local AI through Ollama.
 ## 🛠️ What I work with
 
 <p>
-  <img alt="Linux, Debian, Bash, Docker, GitHub Actions, Git, Python, FastAPI, Flask, PostgreSQL, Node.js, TypeScript, JavaScript, React, Electron, Vite, C++, PyTorch, Raspberry Pi" src="https://skillicons.dev/icons?i=linux,debian,bash,docker,githubactions,git,py,fastapi,flask,postgres,nodejs,ts,js,react,electron,vite,cpp,pytorch,raspberrypi&perline=10">
+  <img alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Vite, Node.js, Electron, Python, Flask, FastAPI, PostgreSQL, Docker, GitHub Actions, Git, Linux, C++, PyTorch" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vite,nodejs,electron,py,flask,fastapi,postgres,docker,githubactions,git,linux,cpp,pytorch&perline=10">
 </p>
 
 | Area | In practice |
 |---|---|
-| **CI/CD** | GitHub Actions: tests, lint, typecheck, Docker build and health check, gitleaks secret scanning |
-| **Containers** | Multi-stage images, non-root users, health checks, Docker Compose stacks |
-| **Linux** | Daily Debian user; install and health-check scripts that run without root, checked with shellcheck |
-| **Testing** | Unit and end-to-end suites, shared fixtures across languages, sanitizer and fault-injection builds |
-| **Backend** | Python (FastAPI, Flask), PostgreSQL, SQLAlchemy, Node.js |
+| **Frontend** | React, Next.js, TypeScript, Vite; responsive PWAs; accessible UI |
+| **Mobile** | React Native with Expo (Android builds, QR scanning) |
+| **Backend** | Python (Flask, FastAPI), Node.js, REST APIs, auth and roles, transactional email |
+| **Data** | PostgreSQL, SQLAlchemy, migrations, ETL from Excel/CSV, reports |
+| **Desktop** | Electron with a sandboxed renderer and validated IPC |
+| **Testing** | Unit and end-to-end suites (pytest, Node test runner, Playwright), shared fixtures across languages |
+| **Shipping** | Docker and Docker Compose, GitHub Actions CI, gitleaks secret scanning; Linux (Debian) daily |
 
 <p align="center"><sub>Reach me on <a href="https://www.linkedin.com/in/santiago-aispur-300572207/">LinkedIn</a>.</sub></p>
