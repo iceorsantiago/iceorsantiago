@@ -11,6 +11,28 @@
 
 I'm a 7th-semester Computer Science student at Yachay Tech University. Linux (Debian 13) is my daily driver, and I care about what happens after "it works on my machine": **repeatable builds, containers, CI pipelines, tests that catch regressions, and docs that say what was and wasn't verified.** Every repo below runs its tests and a secret scan in GitHub Actions on each push.
 
+## 🌐 Running in production
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hackthefest.yachaytech.edu.ec"><img src="assets/compufest.png" alt="CompuFest event app screenshots" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+
+### [CompuFest 2026 · Hackathon Edition](https://hackthefest.yachaytech.edu.ec) ↗
+Registration, payments and on-site operations for Yachay Tech's hackathon (9–11 Dec 2026). I was **Scrum Master** and the top committer (156 of 275 commits on the web platform, 83 of 121 on the mobile app).
+
+- **Live at** [hackthefest.yachaytech.edu.ec](https://hackthefest.yachaytech.edu.ec): Docker Compose stack (PostgreSQL · Flask API · Next.js) behind **Nginx with TLS, rate limiting and security headers**
+- **Ops:** `pg_dump` backup script for cron (retention, off-site copy), health endpoint, post-deploy smoke test, GitHub Actions CI
+- **Real load:** 65 participants · 31 teams · 11 institutions; the Expo staff app did **QR check-in for every participant** and 248 meal redemptions
+
+<sub>Source is private (university event). Team: Ariel Pincay (backend and container setup), William Garzon and others.</sub>
+
+</td>
+</tr>
+</table>
+
 ## 🚀 Featured projects
 
 <table>
