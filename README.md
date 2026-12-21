@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/iceorsantiago/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Santiago%20Aispur-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/santiago-aispur-300572207/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Santiago%20Aispur-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <img alt="Open to junior and intern roles" src="https://img.shields.io/badge/Open%20to-Junior%20DevOps%20%C2%B7%20Intern-2ea043?style=for-the-badge">
   <img alt="Remote or Quito, Ecuador" src="https://img.shields.io/badge/Remote%20%C2%B7%20Quito-Ecuador-555?style=for-the-badge">
 </p>
@@ -113,4 +113,4 @@ Food traceability and automatic donor reports for the Imbabura Food Bank. Team R
 | **Testing** | Unit and end-to-end suites, shared fixtures across languages, sanitizer and fault-injection builds |
 | **Backend** | Python (FastAPI, Flask), PostgreSQL, SQLAlchemy, Node.js |
 
-<p align="center"><sub>Reach me on <a href="https://www.linkedin.com/in/iceorsantiago/">LinkedIn</a>.</sub></p>
+<p align="center"><sub>Reach me on <a href="https://www.linkedin.com/in/santiago-aispur-300572207/">LinkedIn</a>.</sub></p>
