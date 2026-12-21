@@ -115,7 +115,7 @@ Local-first study and time tracker for Linux, with local AI through Ollama.
 | [computer-networks-coursework](https://github.com/iceorsantiago/computer-networks-coursework)<br><sub>LLM fix verifier over a networked API · sockets · Docker</sub> | Computer Networks |
 | [reinforcement-learning-coursework](https://github.com/iceorsantiago/reinforcement-learning-coursework)<br><sub>Tabular RL vs DQN · 10 seeds · LangGraph agent</sub> | Intelligent Agents |
 
-<sub>**Also completed:** Operating Systems · Computer Networks · Computer Architecture · Databases · Web Development · Advanced Programming (C/C++) · Neural Networks · Computational Logic · Numerical Methods · Multilinear Algebra</sub>
+<sub>**Other courses:** Computer Architecture · Databases · Web Development · Advanced Programming (C/C++) · Neural Networks · Computational Logic · Numerical Methods · Multilinear Algebra</sub>
 
 </td>
 </tr>
