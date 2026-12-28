@@ -61,7 +61,7 @@ UV-index traffic light for Urcuquí, Ecuador. YOSW 2026 Ideathon, team lead.
 - FastAPI API · Expo Android app · React PWA · SMS for offline farms
 - One contract fixture file shared by the Python and TypeScript tests
 - Multi-stage Docker image, non-root, health check, Render blueprint
-- **421 tests** · 5 CI jobs, including a container health check
+- **420+ tests** · 5 CI jobs, including a container health check
 
 </td>
 </tr>
@@ -73,7 +73,9 @@ UV-index traffic light for Urcuquí, Ecuador. YOSW 2026 Ideathon, team lead.
 ### [Kernel Nutritivo](https://github.com/iceorsantiago/food-bank-imbabura) · 🥈 2nd place
 Food traceability and automatic donor reports for the Imbabura Food Bank. Team Red Bytes, 2026.
 
-- Python ETL into PostgreSQL, Flask API with server-side roles
+**My part:** PostgreSQL schema, ETL, simulated dataset, repository setup and the initial frontend scaffold.
+
+- Python ETL into PostgreSQL; the team's Flask API with server-side roles
 - Excel, CSV, PDF and Power BI reports per donor; QR lot tracing
 - Docker Compose stack · **181 backend + 28 frontend tests** · CI
 
@@ -88,7 +90,7 @@ Local-first study and time tracker for Linux, with local AI through Ollama.
 - Privacy enforced in the main process: cloud AI refused until consent; keys sealed by the system keyring
 - Encrypted data file option, daily snapshots, recovery screen
 - CI on every push: tests, lint, `npm audit`, gitleaks, Windows/Linux build matrix; release workflow with SHA256 sums + SBOM
-- **463 unit tests** · `.deb` packaging · `doctor.sh` health check
+- **470+ unit tests** · `.deb` packaging · `doctor.sh` health check
 - **[StudyFlow Lite](https://github.com/iceorsantiago/studyflow-lite)**: separate app for laptops without a graphics card, local AI only, Linux and Windows (not released yet, builds from source)
 
 </td>
