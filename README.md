@@ -89,6 +89,7 @@ Local-first study and time tracker for Linux, with local AI through Ollama.
 - Encrypted data file option, daily snapshots, recovery screen
 - CI on every push: tests, lint, `npm audit`, gitleaks, Windows/Linux build matrix; release workflow with SHA256 sums + SBOM
 - **463 unit tests** · `.deb` packaging · `doctor.sh` health check
+- **[StudyFlow Lite](https://github.com/iceorsantiago/studyflow-lite)**: separate app for laptops without a graphics card, local AI only, Linux and Windows (not released yet, builds from source)
 
 </td>
 </tr>
